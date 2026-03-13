@@ -6,10 +6,12 @@ fn main() {
 
     print!("$ ");
 
-    io::stdout().flush().unwrap();
-    io::stdin().read_line(&mut command).unwrap();
+    loop {
+        io::stdout().flush().unwrap();
+        io::stdin().read_line(&mut command).unwrap();
 
-    let command = command.trim();
+        let command = command.trim();
 
-    println!("{}: command not found", command);
+        println!("{}: command not found", command);
+    }
 }
