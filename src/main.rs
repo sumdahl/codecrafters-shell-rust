@@ -5,6 +5,7 @@ fn main() {
     let mut command = String::new();
 
     loop {
+        command.clear();
         print!("$ ");
         io::stdout().flush().unwrap();
         io::stdin().read_line(&mut command).unwrap();
